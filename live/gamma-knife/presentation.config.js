@@ -1,0 +1,1 @@
+/*! © Ahmed Qais Hamza. All rights reserved. */window.GK_CONFIG={title:"GAMMA KNIFE",subtitle:"The Science of Precision",tagline:"The power to reach what we cannot touch.",university:"University of Babylon",department:"Biomedical Engineering Department",year:"",supervisor:"",presenters:[{name:"Ahmed Qais"},{name:"and four classmates"}],totalMinutes:15,minutesPerSpeaker:3};

@@ -1,0 +1,37 @@
+1:"$Sreact.fragment"
+2:"static/chunks/825-23e91519e8305860.js"
+3:"static/chunks/366-22d2ba7a064fac87.js"
+4:"static/chunks/app/layout-1713f2463ccb5766.js"
+5:I[7850,["825","$2","366","$3","177","$4"],"Shell"]
+6:I[9630,[],""]
+7:"static/chunks/app/error-f38e5d2fb74feefb.js"
+8:I[6009,["825","$2","39","$7"],"default"]
+9:I[1380,[],""]
+a:"static/chunks/app/activities/%5Bslug%5D/page-8b30369d81d0a850.js"
+b:I[5587,["825","$2","806","$a"],""]
+14:I[6580,["825","$2","806","$a"],"Share"]
+15:I[887,[],"OutletBoundary"]
+16:"$Sreact.suspense"
+19:"ViewportBoundary"
+1a:I[887,[],"$19"]
+1b:"MetadataBoundary"
+1c:I[887,[],"$1b"]
+1d:I[214,[],"IconMark"]
+:HL["/live/misbar-line/_next/static/css/5407cf366a52ade3.css","style"]
+:HL["/live/misbar-line/fonts/Alexandria-arabic.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+d:X
+10:X
+10:C
+13:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","section",null,{"data-tone":"paper","className":"g g-paper story last","children":[false,[null,["$","div",null,{"className":"wrap","children":[["$","p",null,{"className":"eyebrow","children":"إنجاز · ٢٠٢٦"}],["$","h1",null,{"className":"h1 story-title","children":"المشاركة التطوعية في مهرجان بابل الدولي ومعرض بابل للكتاب"}],["$","div",null,{"className":"story-bar","children":[false,false,["$","$L14",null,{"title":"المشاركة التطوعية في مهرجان بابل الدولي ومعرض بابل للكتاب","text":"ساهم فريق مسبار التطوعي في تنظيم الفعاليات من خلال تقديم خدمات التشريفات والدعم اللوجستي، دعماً للأنشطة الثقافية والمساهمة في إنجاحها."}]]}],false,["$","div",null,{"className":"prose col","children":[["$","p","ساهم فريق مسبار التطوعي في تنظيم الفعاليات من خلال تقديم خدمات التشريفات والدعم اللوجستي، دعماً للأنشطة الثقافية والمساهمة في إنجاحها.",{"children":"ساهم فريق مسبار التطوعي في تنظيم الفعاليات من خلال تقديم خدمات التشريفات والدعم اللوجستي، دعماً للأنشطة الثقافية والمساهمة في إنجاحها."}]]}],false,["$","nav",null,{"className":"around","aria-label":"منشورات ثانية","children":[null,["$","$Lb",null,{"href":"/activities/festival-history","children":[["$","small",null,{"children":"الأقدم"}],["$","strong",null,{"children":"ورشة «تاريخ مهرجان بابل الدولي»"}]]}]]}],["$","p",null,{"className":"more-row back-row","data-stop":"bead","children":["$","$Lb",null,{"className":"more","href":"/activities","children":"كل النشاطات"}]}]]}]]]}],null,["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":"$@18","v":null,"s":"$d"}}]]
+11:[["children",{"s":{"n":"slug","t":"d","k":"babylon-festival","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@12","v":"$10","s":"$d"},"c":"$Q13"}]]
+e:[["children",{"s":"activities","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@f","v":"$10","s":"$d"},"c":"$Q11"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/live/misbar-line/_next/static/css/5407cf366a52ade3.css","precedence":"next"}]],["$","html",null,{"lang":"ar","dir":"rtl","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","link",null,{"rel":"preload","href":"/live/misbar-line/fonts/Alexandria-arabic.woff2","as":"font","type":"font/woff2","crossOrigin":"anonymous"}]}],["$","body",null,{"children":["$","$L5",null,{"chrome":{"name":"فريق مسبار التطوعي","short":"فريق مسبار","tagline":"كل كتاب عالم، وكل عالم يحتاج مسباراً","socials":[],"city":"بابل، العراق","links":[{"href":"/about","label":"من نحن"},{"href":"/team","label":"الطاقم"},{"href":"/activities","label":"نشاطاتنا"},{"href":"/library","label":"المكتبة"},{"href":"/certificates","label":"الشهادات"}]},"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$8","errorStyles":[],"errorScripts":null,"template":["$","$L9",null,{}],"notFound":[["$","section",null,{"data-tone":"burgundy","className":"g g-burgundy hero last","children":[false,["$","div",null,{"className":"wrap two","children":[["$","div",null,{"children":[["$","p",null,{"className":"eyebrow","children":"ضاع الخط هنا"}],["$","h1",null,{"className":"h1","children":"هذي الصفحة مو موجودة"}],["$","div",null,{"className":"actions","children":["$","$Lb",null,{"className":"btn","href":"/","children":"ارجع للبداية"}]}]]}],["$","div",null,{"className":"slot slot-dive","data-stop":"dive"}]]}]]}],[]]}]}]}]]}]]}],"p":"$@c","v":null,"s":"$d"},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#711f2b"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"المشاركة التطوعية في مهرجان بابل الدولي ومعرض بابل للكتاب | فريق مسبار التطوعي"}],["$","meta","1",{"name":"description","content":"فريق ثقافي تطوعي شبابي مستقل من مدينة بابل، يهتم بالكتاب ويسعى لإحياء ثقافة القراءة."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"name":"format-detection","content":"telephone=no, date=no, address=no, email=no"}],["$","link","4",{"rel":"icon","href":"/live/misbar-line/favicon.ico?5773038e948dc8e7","type":"image/x-icon","sizes":"16x16"}],["$","link","5",{"rel":"icon","href":"/live/misbar-line/icon.png?ae81e69fc516ecec","type":"image/png","sizes":"512x512"}],["$","link","6",{"rel":"apple-touch-icon","href":"/live/misbar-line/apple-icon.png?6d1b52640c524551","type":"image/png","sizes":"180x180"}],["$","$L1d","7",{}]]}]}],null]}],null]}],"p":"$@1e","v":null,"s":"$d"}},"u":"$@1f","b":"4tIgm_TJNdBUBHWz3YnwP"}
+17:null
+d:300
+1f:true
+d:C
+12:"$undefined"
+f:"$undefined"
+c:"$undefined"
+1e:"$undefined"
+18:"$undefined"

@@ -1,0 +1,35 @@
+1:"$Sreact.fragment"
+2:"static/chunks/825-23e91519e8305860.js"
+3:"static/chunks/366-22d2ba7a064fac87.js"
+4:"static/chunks/app/layout-fadfeedc0695c6dc.js"
+5:I[3904,["825","$2","366","$3","177","$4"],"Shell"]
+6:I[9630,[],""]
+7:"static/chunks/app/error-5716f33ccf6cfdcb.js"
+8:I[6009,["825","$2","39","$7"],"default"]
+9:I[1380,[],""]
+a:"static/chunks/app/library/page-519389e9f8975535.js"
+b:I[5587,["825","$2","382","$a"],""]
+12:I[5633,["825","$2","382","$a"],"Shelf"]
+13:I[887,[],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[887,[],"$17"]
+19:"MetadataBoundary"
+1a:I[887,[],"$19"]
+1b:I[214,[],"IconMark"]
+:HL["/live/misbar/_next/static/css/37a519c3bded6eb8.css","style"]
+:HL["/live/misbar/fonts/Alexandria-arabic.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+d:X
+10:X
+10:C
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","section",null,{"data-tone":"olive","className":"g g-olive head","children":[false,["$","div",null,{"className":"wrap two","children":[["$","div",null,{"children":[["$","p",null,{"className":"eyebrow","children":"مكتبة مسبار"}],["$","h1",null,{"className":"h1","children":"كتب قرأها أعضاء الفريق"}],["$","p",null,{"className":"sub","children":"ترشيحات مكتوبة بكلماتنا، مو قائمة أفضل الكتب."}],"$undefined"]}],["$","div",null,{"className":"slot slot-head","data-stop":"book"}]]}]]}],["$","section",null,{"data-tone":"paper","className":"g g-paper last","children":[["$","svg",null,{"className":"edge","viewBox":"0 0 1440 72","preserveAspectRatio":"none","aria-hidden":true,"children":["$","path",null,{}]}],["$","div",null,{"className":"wrap","children":[["$","div",null,{"className":"title","data-stop":"loop","children":[["$","p",null,{"className":"eyebrow","children":"الرف"}],["$","h2",null,{"className":"h2","children":"مكتبة مسبار"}]]}],["$","p",null,{"className":"col hint","children":"اضغط أي كتاب حتى ينقلب وتقرأ ليش رشحناه."}],["$","div",null,{"className":"scene-mark col","data-scene":"shelf"}],["$","$L12",null,{"books":[{"id":"0","title":"النبي","author":"جبران خليل جبران","note":"صفحات قليلة تنقرأ أكثر من مرة.","month":false},{"id":"1","title":"ساق البامبو","author":"سعود السنعوسي","note":"سؤال الهوية بأبسط لغة.","month":false},{"id":"2","title":"عزازيل","author":"يوسف زيدان","note":"تاريخ ورهبة وأسئلة ما تترك القارئ.","month":false},{"id":"3","title":"البؤساء","author":"فيكتور هوغو","note":"أطول كتاب بالرف، وأكثر كتاب اختلفنا عليه.","month":false},{"id":"4","title":"مدن الملح","author":"عبد الرحمن منيف","note":"كيف يتغير مكان كامل بلحظة وحدة.","month":false},{"id":"5","title":"الجريمة والعقاب","author":"فيودور دوستويفسكي","note":"رحلة بعقل إنسان خاف من نفسه.","month":false},{"id":"6","title":"اللؤلؤة","author":"جون شتاينبك","note":"","month":false},{"id":"7","title":"موت إيفان إيليتش","author":"ليو تولستوي","note":"","month":false}]}],["$","div",null,{"className":"block","children":["$","$Lb",null,{"className":"next col","href":"/certificates","data-stop":"bead","children":[["$","small",null,{"children":"الفصل الجاي"}],["$","strong",null,{"children":"الشهادات والتكريمات"}]]}]}]]}]]}]],null,["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$d"}}]]
+e:[["children",{"s":"library","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@f","v":"$10","s":"$d"},"c":"$Q11"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/live/misbar/_next/static/css/37a519c3bded6eb8.css","precedence":"next"}]],["$","html",null,{"lang":"ar","dir":"rtl","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","link",null,{"rel":"preload","href":"/live/misbar/fonts/Alexandria-arabic.woff2","as":"font","type":"font/woff2","crossOrigin":"anonymous"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var n=navigator.connection;if(window.WebGLRenderingContext&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&!(n&&n.saveData))document.documentElement.classList.add('stage-on')}catch(e){}"}}]]}],["$","body",null,{"children":["$","$L5",null,{"chrome":{"name":"فريق مسبار التطوعي","short":"فريق مسبار","tagline":"كل كتاب عالم، وكل عالم يحتاج مسباراً","socials":[],"city":"بابل، العراق","links":[{"href":"/about","label":"من نحن"},{"href":"/team","label":"الطاقم"},{"href":"/activities","label":"نشاطاتنا"},{"href":"/library","label":"المكتبة"},{"href":"/certificates","label":"الشهادات"}]},"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$8","errorStyles":[],"errorScripts":null,"template":["$","$L9",null,{}],"notFound":[["$","section",null,{"data-tone":"burgundy","className":"g g-burgundy hero last","children":[false,["$","div",null,{"className":"wrap two","children":[["$","div",null,{"children":[["$","p",null,{"className":"eyebrow","children":"ضاع الخط هنا"}],["$","h1",null,{"className":"h1","children":"هذي الصفحة مو موجودة"}],["$","div",null,{"className":"actions","children":["$","$Lb",null,{"className":"btn","href":"/","children":"ارجع للبداية"}]}]]}],["$","div",null,{"className":"slot slot-dive","data-stop":"dive"}]]}]]}],[]]}]}]}]]}]]}],"p":"$@c","v":null,"s":"$d"},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#711f2b"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"مكتبة مسبار | فريق مسبار التطوعي"}],["$","meta","1",{"name":"description","content":"كتب قرأها أعضاء فريق مسبار ويرشحونها لك، ومعها كتاب الشهر."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"name":"format-detection","content":"telephone=no, date=no, address=no, email=no"}],["$","link","4",{"rel":"icon","href":"/live/misbar/favicon.ico?5773038e948dc8e7","type":"image/x-icon","sizes":"16x16"}],["$","link","5",{"rel":"icon","href":"/live/misbar/icon.png?ae81e69fc516ecec","type":"image/png","sizes":"512x512"}],["$","link","6",{"rel":"apple-touch-icon","href":"/live/misbar/apple-icon.png?6d1b52640c524551","type":"image/png","sizes":"180x180"}],["$","$L1b","7",{}]]}]}],null]}],null]}],"p":"$@1c","v":null,"s":"$d"}},"u":"$@1d","b":"KCSRoRcVCwGYJXNg_nfdi"}
+15:null
+d:300
+1d:true
+d:C
+f:"$undefined"
+c:"$undefined"
+1c:"$undefined"
+16:"$undefined"

@@ -1,0 +1,5 @@
+:HL["/live/misbar/_next/static/css/37a519c3bded6eb8.css","style"]
+:HL["/live/misbar/fonts/Alexandria-arabic.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"join","h":96,"c":"$Q2"}]]
+0:{"b":"KCSRoRcVCwGYJXNg_nfdi","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

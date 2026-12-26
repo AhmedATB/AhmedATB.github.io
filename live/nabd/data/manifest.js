@@ -1,0 +1,1 @@
+/*! © Ahmed Qais Hamza. All rights reserved. */window.ST_MANIFEST={course:{title:"الأجهزة الطبية",titleEn:"Medical Instrumentation",place:"University of Babylon · Department of Biomedical Engineering"},lectures:["lec01","lec02","lec03"]};

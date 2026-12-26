@@ -1,0 +1,32 @@
+2:"$Sreact.fragment"
+3:I[7121,[],""]
+4:I[4581,[],""]
+d:"static/chunks/5272-ea9574153c61af75.js"
+e:"static/chunks/8913-841620638f8b1a43.js"
+f:"static/chunks/app/ar/enter/%5Bid%5D/page-ca3babd1cace361e.js"
+10:I[9763,["5272","$d","8913","$e","1757","$f"],"Place"]
+11:I[484,[],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[484,[],"$15"]
+17:"MetadataBoundary"
+18:I[484,[],"$17"]
+19:I[6869,[],"IconMark"]
+:HL["/_next/static/css/91b71b792f20f228.css","style"]
+6:X
+9:X
+9:C
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","$L10","muscles",{"at":{"id":"muscles","title":"العضلات","line":"خمس أفكار بسيطة، ومجسم لكل فكرة. كل مجسم يتحرك وحده، أو بيدك.","address":"/live/muscles/","tone":{"paper":"#0b0709","ink":"#f3eaec","mark":"#ef5d73"},"cover":{"src":"/media/archive/muscles/01.webp","w":1600,"h":900},"deck":{"shape":1.7777777777777777,"pages":[{"src":"/media/archive/muscles/01.webp","name":"العضلات"},{"src":"/media/archive/muscles/02.webp","name":"ثلاثة أنواع من العضلات"},{"src":"/media/archive/muscles/03.webp","name":"خمس أفكار بسيطة"},{"src":"/media/archive/muscles/04.webp","name":"حبل من حبال أصغر"},{"src":"/media/archive/muscles/05.webp","name":"كل ليفة خلية عملاقة واحدة"},{"src":"/media/archive/muscles/06.webp","name":"في الداخل: ملايين المحركات الدقيقة"},{"src":"/media/archive/muscles/07.webp","name":"الانقباض انزلاق، لا انكماش"},{"src":"/media/archive/muscles/08.webp","name":"رؤوس الميوسين تجدّف كالمجاذيف"},{"src":"/media/archive/muscles/09.webp","name":"القِصَر الزائد أو الشد الزائد أضعف"},{"src":"/media/archive/muscles/10.webp","name":"الأحمال الثقيلة تتحرك ببطء"},{"src":"/media/archive/muscles/11.webp","name":"عضلتك ذات الرأسين تبذل تسعة أضعاف الوزن"},{"src":"/media/archive/muscles/12.webp","name":"الهيكل الخارجي يتقاسم العمل"},{"src":"/media/archive/muscles/13.webp","name":"كهرباء العضلة تحرك يدًا روبوتية"},{"src":"/media/archive/muscles/14.webp","name":"أين يستخدم المهندسون علم العضلات"},{"src":"/media/archive/muscles/15.webp","name":"شكرًا لكم"}],"chapters":[{"title":"المقدمة","from":0,"count":3},{"title":"التركيب","from":3,"count":3},{"title":"الانقباض","from":6,"count":2},{"title":"القوة","from":8,"count":2},{"title":"الروافع","from":10,"count":2},{"title":"إشارات العضلات","from":12,"count":3}]},"home":"/presentations/#muscles","work":{"href":"/archive/muscles/","large":false}}}]],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/91b71b792f20f228.css","precedence":"next"}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$6"}}]]
+a:[["children",{"s":{"n":"id","t":"d","k":"muscles","s":[]},"h":131168,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$9","s":"$6"},"c":"$Qc"}]]
+7:[["children",{"s":"enter","h":262240,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@8","v":"$9","s":"$6"},"c":"$Qa"}]]
+1:[["children",{"s":"ar","h":262208,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":null,"s":"$6"},"c":"$Q7"}]]
+0:{"t":{"t":{"s":"","h":262160,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#101110"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"العضلات. أحمد قيس حمزة"}],["$","meta","1",{"name":"description","content":"خمس أفكار بسيطة، ومجسم لكل فكرة. كل مجسم يتحرك وحده، أو بيدك."}],["$","meta","2",{"name":"author","content":"Ahmed Qais Hamza"}],["$","link","3",{"rel":"canonical","href":"https://ahmedatb.github.io/ar/enter/muscles/"}],["$","link","4",{"rel":"alternate","hrefLang":"en","href":"https://ahmedatb.github.io/enter/muscles/"}],["$","link","5",{"rel":"alternate","hrefLang":"ar","href":"https://ahmedatb.github.io/ar/enter/muscles/"}],["$","link","6",{"rel":"alternate","hrefLang":"x-default","href":"https://ahmedatb.github.io/enter/muscles/"}],["$","meta","7",{"property":"og:title","content":"العضلات"}],["$","meta","8",{"property":"og:description","content":"خمس أفكار بسيطة، ومجسم لكل فكرة. كل مجسم يتحرك وحده، أو بيدك."}],["$","meta","9",{"property":"og:url","content":"https://ahmedatb.github.io/ar/enter/muscles/"}],["$","meta","10",{"property":"og:site_name","content":"أحمد قيس حمزة"}],["$","meta","11",{"property":"og:locale","content":"ar"}],["$","meta","12",{"property":"og:image","content":"https://ahmedatb.github.io/media/share/ar/muscles.jpg"}],["$","meta","13",{"property":"og:image:width","content":"1200"}],["$","meta","14",{"property":"og:image:height","content":"630"}],["$","meta","15",{"property":"og:type","content":"website"}],["$","meta","16",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","17",{"name":"twitter:title","content":"العضلات"}],["$","meta","18",{"name":"twitter:description","content":"خمس أفكار بسيطة، ومجسم لكل فكرة. كل مجسم يتحرك وحده، أو بيدك."}],["$","meta","19",{"name":"twitter:image","content":"https://ahmedatb.github.io/media/share/ar/muscles.jpg"}],["$","meta","20",{"name":"twitter:image:width","content":"1200"}],["$","meta","21",{"name":"twitter:image:height","content":"630"}],["$","link","22",{"rel":"icon","href":"/favicon.ico?b27e1b6c566bf9fc","type":"image/x-icon","sizes":"16x16"}],["$","link","23",{"rel":"icon","href":"/icon.svg?cc6053ede2bd948f","type":"image/svg+xml","sizes":"any"}],["$","link","24",{"rel":"apple-touch-icon","href":"/apple-icon.png?59ad7044e7280136","type":"image/png","sizes":"180x180"}],["$","$L19","25",{}]]}]}],null]}],null]}],"p":"$@1a","v":null,"s":"$6"}},"u":"$@1b","b":"H2uNIR4VN26v4hiQ876-J"}
+13:null
+1b:true
+6:300
+6:C
+b:"$undefined"
+8:"$undefined"
+5:"$undefined"
+1a:"$undefined"
+14:"$undefined"

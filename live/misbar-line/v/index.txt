@@ -1,0 +1,35 @@
+1:"$Sreact.fragment"
+4:I[9630,[],""]
+5:I[1380,[],""]
+8:I[671,[],"ClientPageRoot"]
+9:"static/chunks/app/v/page-e516f7ba65fe1175.js"
+a:I[3001,["615","$9"],"default"]
+d:I[887,[],"OutletBoundary"]
+e:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[887,[],"$10"]
+13:"MetadataBoundary"
+14:I[887,[],"$13"]
+16:I[5718,[],"default",1]
+:HL["/live/misbar-line/_next/static/css/5407cf366a52ade3.css","style"]
+6:X
+7:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L8",null,{"Component":"$a","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@b","$@c"]}}],null,["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":false,"v":null}}]]
+3:[["children",{"s":"v","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$6"},"c":"$Q7"}]]
+0:{"P":null,"c":["","v",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/live/misbar-line/_next/static/css/5407cf366a52ade3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L2"]}],"p":false,"v":null},"c":"$Q3"},"h":{"r":["$","$1","h",{"children":[null,["$","$L11",null,{"children":"$L12"}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":"$L15"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$16",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"4tIgm_TJNdBUBHWz3YnwP"}
+6:C
+b:{}
+c:"$7:0:1:d:r:props:children:0:props:serverProvidedParams:params"
+17:"static/chunks/825-23e91519e8305860.js"
+18:"static/chunks/366-22d2ba7a064fac87.js"
+19:"static/chunks/app/layout-1713f2463ccb5766.js"
+1a:I[7850,["825","$17","366","$18","177","$19"],"Shell"]
+1b:"static/chunks/app/error-f38e5d2fb74feefb.js"
+1c:I[6009,["825","$17","39","$1b"],"default"]
+1d:"static/chunks/app/page-beee871963d3a6ad.js"
+1e:I[5587,["825","$17","974","$1d"],""]
+:HL["/live/misbar-line/fonts/Alexandria-arabic.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+2:["$","html",null,{"lang":"ar","dir":"rtl","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","link",null,{"rel":"preload","href":"/live/misbar-line/fonts/Alexandria-arabic.woff2","as":"font","type":"font/woff2","crossOrigin":"anonymous"}]}],["$","body",null,{"children":["$","$L1a",null,{"chrome":{"name":"فريق مسبار التطوعي","short":"فريق مسبار","tagline":"كل كتاب عالم، وكل عالم يحتاج مسباراً","socials":[],"city":"بابل، العراق","links":[{"href":"/about","label":"من نحن"},{"href":"/team","label":"الطاقم"},{"href":"/activities","label":"نشاطاتنا"},{"href":"/library","label":"المكتبة"},{"href":"/certificates","label":"الشهادات"}]},"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$1c","errorStyles":[],"errorScripts":null,"template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","section",null,{"id":"$undefined","data-tone":"burgundy","className":"g g-burgundy hero last","children":[false,["$","div",null,{"className":"wrap two","children":[["$","div",null,{"children":[["$","p",null,{"className":"eyebrow","children":"ضاع الخط هنا"}],["$","h1",null,{"className":"h1","children":"هذي الصفحة مو موجودة"}],["$","div",null,{"className":"actions","children":["$","$L1e",null,{"className":"btn","href":"/","children":"ارجع للبداية"}]}]]}],["$","div",null,{"className":"slot slot-dive","data-stop":"dive"}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}]
+12:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#711f2b"}]]
+1f:I[214,[],"IconMark"]
+f:null
+15:[["$","title","0",{"children":"فريق مسبار التطوعي"}],["$","meta","1",{"name":"description","content":"فريق ثقافي تطوعي شبابي مستقل من مدينة بابل، يهتم بالكتاب ويسعى لإحياء ثقافة القراءة."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"name":"format-detection","content":"telephone=no, date=no, address=no, email=no"}],["$","link","4",{"rel":"icon","href":"/live/misbar-line/favicon.ico?5773038e948dc8e7","type":"image/x-icon","sizes":"16x16"}],["$","link","5",{"rel":"icon","href":"/live/misbar-line/icon.png?ae81e69fc516ecec","type":"image/png","sizes":"512x512"}],["$","link","6",{"rel":"apple-touch-icon","href":"/live/misbar-line/apple-icon.png?6d1b52640c524551","type":"image/png","sizes":"180x180"}],["$","$L1f","7",{}]]

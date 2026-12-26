@@ -1,0 +1,32 @@
+2:"$Sreact.fragment"
+3:I[7121,[],""]
+4:I[4581,[],""]
+d:"static/chunks/5272-ea9574153c61af75.js"
+e:"static/chunks/8913-841620638f8b1a43.js"
+f:"static/chunks/app/ar/enter/%5Bid%5D/page-ca3babd1cace361e.js"
+10:I[9763,["5272","$d","8913","$e","1757","$f"],"Place"]
+11:I[484,[],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[484,[],"$15"]
+17:"MetadataBoundary"
+18:I[484,[],"$17"]
+19:I[6869,[],"IconMark"]
+:HL["/_next/static/css/91b71b792f20f228.css","style"]
+6:X
+9:X
+9:C
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","$L10","nabd",{"at":{"id":"nabd","title":"نبض","line":"رفيق دراسة لمادة واحدة. عطّل جزءًا من القلب أو من الجهاز، وراقب ما يترتب عليه.","note":"نسخة خاصة بهذا الموقع: حُذفت شرائح المحاضِر وأفلامه.","address":"/live/nabd/","tone":{"paper":"#0a0e17","ink":"#e9edf5","mark":"#ff5c6c"},"cover":{"src":"/media/archive/nabd/night.webp","w":1440,"h":810},"home":"/web/applications/#nabd","work":{"href":"/archive/nabd/","large":false}}}]],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/91b71b792f20f228.css","precedence":"next"}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$6"}}]]
+a:[["children",{"s":{"n":"id","t":"d","k":"nabd","s":[]},"h":131168,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$9","s":"$6"},"c":"$Qc"}]]
+7:[["children",{"s":"enter","h":262240,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@8","v":"$9","s":"$6"},"c":"$Qa"}]]
+1:[["children",{"s":"ar","h":262208,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":null,"s":"$6"},"c":"$Q7"}]]
+0:{"t":{"t":{"s":"","h":262160,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#101110"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"نبض. أحمد قيس حمزة"}],["$","meta","1",{"name":"description","content":"رفيق دراسة لمادة واحدة. عطّل جزءًا من القلب أو من الجهاز، وراقب ما يترتب عليه."}],["$","meta","2",{"name":"author","content":"Ahmed Qais Hamza"}],["$","link","3",{"rel":"canonical","href":"https://ahmedatb.github.io/ar/enter/nabd/"}],["$","link","4",{"rel":"alternate","hrefLang":"en","href":"https://ahmedatb.github.io/enter/nabd/"}],["$","link","5",{"rel":"alternate","hrefLang":"ar","href":"https://ahmedatb.github.io/ar/enter/nabd/"}],["$","link","6",{"rel":"alternate","hrefLang":"x-default","href":"https://ahmedatb.github.io/enter/nabd/"}],["$","meta","7",{"property":"og:title","content":"نبض"}],["$","meta","8",{"property":"og:description","content":"رفيق دراسة لمادة واحدة. عطّل جزءًا من القلب أو من الجهاز، وراقب ما يترتب عليه."}],["$","meta","9",{"property":"og:url","content":"https://ahmedatb.github.io/ar/enter/nabd/"}],["$","meta","10",{"property":"og:site_name","content":"أحمد قيس حمزة"}],["$","meta","11",{"property":"og:locale","content":"ar"}],["$","meta","12",{"property":"og:image","content":"https://ahmedatb.github.io/media/share/ar/nabd.jpg"}],["$","meta","13",{"property":"og:image:width","content":"1200"}],["$","meta","14",{"property":"og:image:height","content":"630"}],["$","meta","15",{"property":"og:type","content":"website"}],["$","meta","16",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","17",{"name":"twitter:title","content":"نبض"}],["$","meta","18",{"name":"twitter:description","content":"رفيق دراسة لمادة واحدة. عطّل جزءًا من القلب أو من الجهاز، وراقب ما يترتب عليه."}],["$","meta","19",{"name":"twitter:image","content":"https://ahmedatb.github.io/media/share/ar/nabd.jpg"}],["$","meta","20",{"name":"twitter:image:width","content":"1200"}],["$","meta","21",{"name":"twitter:image:height","content":"630"}],["$","link","22",{"rel":"icon","href":"/favicon.ico?b27e1b6c566bf9fc","type":"image/x-icon","sizes":"16x16"}],["$","link","23",{"rel":"icon","href":"/icon.svg?cc6053ede2bd948f","type":"image/svg+xml","sizes":"any"}],["$","link","24",{"rel":"apple-touch-icon","href":"/apple-icon.png?59ad7044e7280136","type":"image/png","sizes":"180x180"}],["$","$L19","25",{}]]}]}],null]}],null]}],"p":"$@1a","v":null,"s":"$6"}},"u":"$@1b","b":"H2uNIR4VN26v4hiQ876-J"}
+13:null
+1b:true
+6:300
+6:C
+b:"$undefined"
+8:"$undefined"
+5:"$undefined"
+1a:"$undefined"
+14:"$undefined"

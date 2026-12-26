@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>GAMMA KNIFE — The Science of Precision</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="noindex">
+<script src="../deck.js" data-kind="gamma"></script>
+<link rel="stylesheet" href="dist/fonts.css">
+<link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+<div id="app">
+  <div id="frame">
+    <canvas id="gl"></canvas>
+    <div id="overlay"></div>
+    <div id="black"></div>
+  </div>
+
+  <div id="loader" role="status" aria-live="polite">
+    <div class="ld-title">GAMMA KNIFE</div>
+    <div class="ld-bar"><i></i></div>
+    <div class="ld-msg">Loading</div>
+  </div>
+
+  <div id="hints" hidden>
+    <div class="hint-info"><div class="hint-pos"></div><div class="hint-gpu"></div></div>
+    <div class="hint-keys">
+      <span><kbd>→</kbd><kbd>Space</kbd> next</span><span><kbd>←</kbd> back</span><span><kbd>R</kbd> replay</span>
+      <span><kbd>O</kbd> overview</span><span><kbd>B</kbd> blackout</span>
+      <span><kbd>F</kbd> fullscreen</span><span><kbd>1–5</kbd> part</span><span><kbd>H</kbd> hide</span>
+    </div>
+  </div>
+
+  <div id="overview" hidden></div>
+  <div id="rehearsal" hidden dir="rtl"></div>
+  <div id="toast" hidden></div>
+  <div id="fatal" hidden></div>
+</div>
+
+<script src="presentation.config.js"></script>
+<script src="dist/asset-list.js"></script>
+<script src="dist/app.js"></script>
+</body>
+</html>

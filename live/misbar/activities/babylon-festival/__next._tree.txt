@@ -1,0 +1,6 @@
+:HL["/live/misbar/_next/static/css/37a519c3bded6eb8.css","style"]
+:HL["/live/misbar/fonts/Alexandria-arabic.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"babylon-festival","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"activities","h":262240,"c":"$Q2"}]]
+0:{"b":"KCSRoRcVCwGYJXNg_nfdi","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
